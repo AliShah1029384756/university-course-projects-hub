@@ -30,6 +30,14 @@ This hub is designed for reviewers, recruiters, and students who need a quick an
 - [University Projects Repository](https://github.com/AliShah1029384756/university-course-projects)
 - [Portfolio Home](https://alishah1029384756.github.io/AliShah1029384756/)
 
+## Interactive Project Previews
+
+- [Browse university project browser demos](https://alishah1029384756.github.io/AliShah1029384756/demos/)
+- [Try Banking System — first available demo](https://alishah1029384756.github.io/AliShah1029384756/demos/university-banking/)
+- [Banking System case study](https://alishah1029384756.github.io/AliShah1029384756/projects/university-banking.html)
+
+These browser previews are educational adaptations; each page documents what is simulated and what is not connected to the original runtime.
+
 ## Featured Areas
 
 - Banking and management systems
