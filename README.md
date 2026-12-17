@@ -35,6 +35,8 @@ This hub is designed for reviewers, recruiters, and students who need a quick an
 - [Browse university project browser demos](https://alishah1029384756.github.io/AliShah1029384756/demos/)
 - [Try Banking System — first available demo](https://alishah1029384756.github.io/AliShah1029384756/demos/university-banking/)
 - [Banking System case study](https://alishah1029384756.github.io/AliShah1029384756/projects/university-banking.html)
+- [Try Inventory Management System](https://alishah1029384756.github.io/AliShah1029384756/demos/university-inventory/)
+- [Inventory Management case study](https://alishah1029384756.github.io/AliShah1029384756/projects/university-inventory.html)
 
 These browser previews are educational adaptations; each page documents what is simulated and what is not connected to the original runtime.
 
