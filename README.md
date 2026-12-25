@@ -19,7 +19,7 @@ This hub is designed for reviewers, recruiters, and students who need a quick an
 
 ## Key Facts
 
-- 16 university projects
+- 16 archive project folders (including a separately attributed third-party reference folder; not 16 owner-authored projects)
 - 9 technical domains
 - Multi-language implementation base (C/C++, Java, Python, JavaScript, SQL)
 - Public portfolio mapping with reproducible project references
@@ -40,7 +40,7 @@ This hub is designed for reviewers, recruiters, and students who need a quick an
 - [Try Student Management System](https://alishah1029384756.github.io/AliShah1029384756/demos/university-student-management/)
 - [Student Management System case study](https://alishah1029384756.github.io/AliShah1029384756/projects/university-student-management.html)
 
-These browser previews are educational adaptations; each page documents what is simulated and what is not connected to the original runtime.
+These browser previews are educational adaptations; each page documents what is simulated and what is not connected to the original runtime. The current preview list is a selected subset of the archive, not a claim that every folder has an interactive demo.
 
 ## Featured Areas
 
@@ -68,4 +68,4 @@ MIT License. See [LICENSE](LICENSE).
 - Email: shahyed99@gmail.com
 - LinkedIn: https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331
 
-Last updated: April 2026
+Documentation review: December 25, 2026 (static README/tree review only; no live link, browser, mobile or accessibility QA performed).
